@@ -206,7 +206,7 @@ export default function TemplateView({ data, revalidate }: { data: any; revalida
         <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                 <div>
-                    <h1 className="text-xl font-semibold tracking-tight">Template Manager</h1>
+                    <h1 className="text-xl font-semibold">Template Manager</h1>
                     <p className="text-sm text-muted-foreground">Manage inventory items, licensed bundles, and operational parameters.</p>
                 </div>
                 <Button onClick={openCreateModal} className="h-9 gap-1.5 px-3">
@@ -223,7 +223,7 @@ export default function TemplateView({ data, revalidate }: { data: any; revalida
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Total Items</span>
-                            <span className="text-xl font-semibold tracking-tight">{items.length}</span>
+                            <span className="text-xl font-semibold">{items.length}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -235,7 +235,7 @@ export default function TemplateView({ data, revalidate }: { data: any; revalida
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Active Status</span>
-                            <span className="text-xl font-semibold tracking-tight">{activeCount} / {items.length}</span>
+                            <span className="text-xl font-semibold">{activeCount} / {items.length}</span>
                         </div>
                     </CardContent>
                 </Card>
@@ -247,7 +247,7 @@ export default function TemplateView({ data, revalidate }: { data: any; revalida
                         </div>
                         <div className="flex flex-col">
                             <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">Inventory Value</span>
-                            <span className="text-xl font-semibold tracking-tight">${totalInventoryValue.toFixed(2)}</span>
+                            <span className="text-xl font-semibold">${totalInventoryValue.toFixed(2)}</span>
                         </div>
                     </CardContent>
                 </Card>
