@@ -1,2 +1,11 @@
 .idea/
 .DS_Store
+
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.agent/
+.agents/
+.claude/
+.gemini/
+*.md.bak-*
